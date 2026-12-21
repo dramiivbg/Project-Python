@@ -189,17 +189,18 @@ prompt = f"Based on the information: '{retrieved_doc}', generate a response of {
 
 # print(message.content[0].text)
 
-from openai import OpenAI
+# from openai import OpenAI
 
-# Initialize OpenAI client
-client = OpenAI(api_key="YOUR OPENAI API KEY")
+# # Initialize OpenAI client
+# client = OpenAI(api_key="YOUR OPENAI API KEY")
 
-response = client.chat.completions.create(
-    model="gpt-4o",
-    messages=[
-        {"role": "system", "content": "You are a helpful assistant."},
-        {"role": "user", "content": prompt},
-    ],
-)
+# response = client.chat.completions.create(
+#     model="gpt-4o",
+#     messages=[
+#         {"role": "system", "content": "You are a helpful assistant."},
+#         {"role": "user", "content": prompt},
+#     ],
+# )
 
-print(response.choices[0].message.content)
+# print(response.choices[0].message.content)
+
